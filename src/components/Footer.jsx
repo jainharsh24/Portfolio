@@ -1,11 +1,19 @@
 const Footer = () => {
     return (
-        <div className='py-8 bg-dark-300'>
-            <div className='container mx-auto px-6 text-center'>
-                <p className='text-gray-400'>2026 Created by Harsh Jain.</p>
+        <footer className='bg-dark-200 border-t border-dark-400/70 py-6'>
+            <div className='container mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm'>
+                <p className='text-gray-400'>
+                    &copy; 2026 Harsh Jain. All rights reserved.
+                </p>
+                <a
+                    href='mailto:harsh.142jain2415@gmail.com'
+                    className='text-gray-300 hover:text-purple transition duration-300'
+                >
+                    harsh.142jain2415@gmail.com
+                </a>
             </div>
-        </div>
-    )
-}
+        </footer>
+    );
+};
 
-export default Footer
+export default Footer;

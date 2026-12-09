@@ -16,7 +16,7 @@ function Hero() {
                 {/* leftside */}
                 <div className='w-full md:w-1/2 text-center md:text-left'>
                     <p className='text-sm sm:text-base uppercase tracking-wider text-purple font-medium mb-2'>
-                        Computer Engineer
+                        Software Engineer
                     </p>
 
                     <h1 className='text-4xl md:text-6xl font-bold mb-4'>
