@@ -1,49 +1,99 @@
-
-import React from 'react';
 import { motion } from 'framer-motion';
+import { FaGithub, FaLinkedin, FaCode } from 'react-icons/fa';
 import myphoto from '../assets/myphoto.jpg';
-
-
 
 function Hero() {
     return (
         <motion.div
-            intial={{ opacity: 0, y: 50 }}
+            initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            vewport={{ once: true }}
+            viewport={{ once: true }}
             id='home'
-            className='min-h-screen flex items-center pt-20 pb-16 bg-gradient-to-r from-[#1a1a1a] via-[#2d2d2d] to-[#1a1a1a]'
+            className='md:min-h-screen flex items-center pt-24 pb-14 md:pt-28 md:pb-16 bg-gradient-to-r from-[#1a1a1a] via-[#2d2d2d] to-[#1a1a1a]'
         >
-            <div className='container ma-auto px-6 flex flex-col md:flex-row items-center justify-between'>
+            <div className='max-w-6xl mx-auto px-5 sm:px-6 flex flex-col-reverse md:flex-row items-center justify-center gap-8 md:gap-12 lg:gap-16'>
                 {/* leftside */}
-                <div className='md:w-1/2 mb-10 md:mb-0'>
-                    <h1 className='text-4xl md:text-6xl font-bold mb-4'>
-                        Hi I'am <span className='text-purple'>Harsh Jain</span>
-                    </h1>
-
-                    <h2 className='text-2xl md:text-4xl font-semibold mb-6 typewriter'>
-                        Java Developer & Problem Solver</h2>
-                    <p className='text-lg text-gray-300 mb-6'> I build practical software solutions with Java, 
-                        Spring Boot,and modern backend technologies — turning problems into
-                        reliable and scalable applications.
+                <div className='w-full md:flex-1 max-w-xl text-center md:text-left'>
+                    <p className='text-sm sm:text-base uppercase tracking-wider text-purple font-medium mb-2'>
+                        Computer Engineer
                     </p>
 
-                    <div className='flex space-x-5'>
-                        <a href='#projects' className='px-6 py-3 bg-purple rounded-lg font-medium hover:bg-purple-700 transition duration-300'>View Work</a>
-                        <a href='#contact' className='px-6 py-3 border border-purple rounded-lg font-medium hover:bg-purple/20 transition duration-300'>Contact me</a>
+                    <h1 className='text-3xl sm:text-4xl md:text-6xl font-bold mb-3 md:mb-4'>
+                        Hi, I&apos;m <span className='text-purple'>Harsh Jain</span>
+                    </h1>
+
+                    <h2 className='text-[1.05rem] sm:text-2xl md:text-3xl lg:text-4xl font-semibold mb-4 md:mb-5 typewriter mx-auto md:mx-0'>
+                        Java Developer &amp; Problem Solver
+                    </h2>
+
+                    <p className='text-base sm:text-lg text-gray-300 mb-6 max-w-2xl mx-auto md:mx-0 leading-relaxed'>
+                        I&apos;m a Computer Engineering student passionate about Java Backend Development and building real-world software solutions. I enjoy solving challenging problems and continuously improving as a software engineer.
+                    </p>
+
+                    {/* Quick Highlight: Problem Solving */}
+                    <div className='mb-6 max-w-sm mx-auto md:mx-0 text-left'>
+                        <a
+                            href='https://leetcode.com/jainharsh24'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            className='block bg-dark-300/80 border border-dark-400 hover:border-purple rounded-xl p-3.5 transition duration-300'
+                        >
+                            <div className='flex items-center gap-2 mb-1'>
+                                <span className='text-lg'>🧠</span>
+                                <h3 className='font-semibold text-white text-sm sm:text-base'>300+ LeetCode Solved</h3>
+                            </div>
+                            <p className='text-xs sm:text-sm text-gray-400'>
+                                Data Structures, Algorithms &amp; strong problem-solving skills
+                            </p>
+                        </a>
+                    </div>
+
+                    <div className='flex flex-wrap justify-center md:justify-start gap-3 sm:gap-4 mb-6'>
+                        <a href='#projects' className='px-5 sm:px-6 py-2.5 sm:py-3 bg-purple rounded-lg font-medium hover:bg-purple/85 transition duration-300'>View Work</a>
+                        <a href='#contact' className='px-5 sm:px-6 py-2.5 sm:py-3 border border-purple rounded-lg font-medium hover:bg-purple/20 transition duration-300'>Contact Me</a>
+                    </div>
+
+                    <div className='flex items-center justify-center md:justify-start space-x-5 text-gray-400'>
+                        <a
+                            href='https://github.com/jainharsh24'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            aria-label='GitHub'
+                            className='hover:text-purple transition duration-300 text-2xl'
+                        >
+                            <FaGithub />
+                        </a>
+                        <a
+                            href='https://www.linkedin.com/in/Harsh-jain24'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            aria-label='LinkedIn'
+                            className='hover:text-purple transition duration-300 text-2xl'
+                        >
+                            <FaLinkedin />
+                        </a>
+                        <a
+                            href='https://leetcode.com/jainharsh24'
+                            target='_blank'
+                            rel='noopener noreferrer'
+                            aria-label='LeetCode'
+                            className='hover:text-purple transition duration-300 text-2xl'
+                        >
+                            <FaCode />
+                        </a>
                     </div>
                 </div>
 
                 {/* rightside */}
-                <div className='md:w-1/2 flex justify-center'>
-                    <div className='relative w-64 h-64 md:w-80 md:h-80'>
-                        <div className='absolute inset-0 rounded-full bg-gradient-to-r from-purple to-pink opacity-70'>
+                <div className='shrink-0 flex justify-center'>
+                    <div className='relative w-40 h-40 sm:w-52 sm:h-52 md:w-80 md:h-80'>
+                        <div className='absolute inset-0 rounded-full bg-gradient-to-r from-purple to-pink p-1 shadow-xl shadow-purple/20'>
                             <motion.img
-                                animate={{ y: [0, -20, 0] }}
+                                animate={{ y: [0, -12, 0] }}
                                 transition={{ duration: 4, repeat: Infinity, repeatType: 'loop', ease: 'easeInOut' }}
-                                className='relative rounded-full w-64 h64 md:w-80 md:h-80 object-cover z-10 '
-                                src={myphoto} alt="profile" />
+                                className='relative rounded-full w-full h-full object-cover z-10'
+                                src={myphoto} alt="Harsh Jain" />
                         </div>
                     </div>
                 </div>
@@ -53,9 +103,3 @@ function Hero() {
 }
 
 export default Hero;
-
-
-
-
-
-

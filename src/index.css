@@ -8,6 +8,10 @@
   font-family: Saira, sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 
 @theme{
   --color-dark-100:#1a1a1a;
@@ -21,16 +25,17 @@
 
 
 .typewriter {
+  display: inline-block;
   overflow: hidden;
-  border-right: 0.15em solid #885CF6;
+  border-right: 0.15em solid #8B5CF6;
   white-space: nowrap;
-  width: 0;
-  animation: typing 3s steps(20, end) forwards, blink-caret 0.75s step-end 4;
+  max-width: 0;
+  animation: typing 2.2s steps(31, end) forwards, blink-caret 0.75s step-end 4 forwards;
 }
 
 @keyframes typing {
-  from { width: 0;}
-  to { width: 24ch; } /* match the number of characters */
+  from { max-width: 0; }
+  to { max-width: 100%; }
 }
 
 @keyframes blink-caret {

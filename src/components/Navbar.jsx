@@ -1,104 +1,68 @@
-import { nav } from 'framer-motion/m';
+import { useState } from 'react';
+import { FaBars, FaXmark } from 'react-icons/fa6';
 
-import React from 'react'
-import { FaBars , FaXmark} from 'react-icons/fa6';
-
+const navLinks = [
+  { href: '#home', label: 'Home' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#experience', label: 'Experience' },
+  { href: '#contact', label: 'Contact' },
+];
 
 const Navbar = () => {
-
-  const [showMenu, setShowMenu] = React.useState(false);
+  const [showMenu, setShowMenu] = useState(false);
 
   return (
-    <nav className = 'fixed w-full z-50 bg-dark-100/90 backdrop-blur-sm py-4 px-8 shadow-lg'>
+    <nav className='fixed top-0 left-0 w-full z-50 bg-dark-100/95 backdrop-blur-md border-b border-dark-300/60 py-3.5 px-5 sm:px-8 shadow-lg'>
       <div className='container mx-auto flex justify-between items-center'>
-        <div>
-          <a href="#" className='text-3xl font-bold text-white'>
-            Harsh
-            <span className='text-purple'>Jain</span>
-            <div className='w-4 h-4 bg-purple rounded-full'></div>
-          </a>
+        <a href="#home" className='inline-flex items-center text-2xl sm:text-3xl font-bold text-white tracking-tight'>
+          Harsh&nbsp;<span className='text-purple'>Jain</span>
+          <span className='w-2.5 h-2.5 bg-purple rounded-full ml-1.5 mt-1'></span>
+        </a>
+
+        {/* Desktop menu */}
+        <div className='hidden md:flex space-x-8 lg:space-x-10'>
+          {navLinks.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className='relative text-white/80 transition duration-300 hover:text-purple group'
+            >
+              <span>{link.label}</span>
+              <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple transition-all duration-300 group-hover:w-full'></span>
+            </a>
+          ))}
         </div>
 
-        <div className='hidden md:flex space-x-10'>
-          <a href="#home" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Home</span>
-            <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple transition-all duration-300 group-hover:w-full'></span>
-          </a>
-
-          <a href="#about" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>About</span>
-            <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple transition-all duration-300 group-hover:w-full'></span>
-          </a>
-
-          <a href="#skills" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Skills</span>
-            <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple transition-all duration-300 group-hover:w-full'></span>
-          </a>
-
-
-          <a href="#projects" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Projects</span>
-            <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple transition-all duration-300 group-hover:w-full'></span>
-          </a>
-
-          <a href="#experience" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Experience</span>
-            <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple transition-all duration-300 group-hover:w-full'></span>
-          </a>
-          <a href="#contact" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Contact</span>
-            <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple transition-all duration-300 group-hover:w-full'></span>
-          </a>
-        </div>
-
-        {/* Mobile menu */}
-        <div className = 'md:hidden text-white'>
-          {
-            showMenu ?
-            <FaXmark onClick={() => setShowMenu(!showMenu)} className='text-2xl cursor-pointer'/>:
-            <FaBars onClick={() => setShowMenu(!showMenu)} className='text-2xl cursor-pointer'/>
-          }
-          
-
-        </div>
-
-        {/* Mobile menu items */}
-        {
-          showMenu && (
-            <div className = 'absolute top-full left-0 w-full md:hidden mt-4 bg-dark-300 h-screen rounded-lg p-4 flex flex-col space-y-4 text-center justify-center'>
-              <a onClick={() => setShowMenu(!showMenu)} href="#home" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Home</span>
-          </a>
-
-          <a onClick={() => setShowMenu(!showMenu)} href="#about" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>About</span>
-          </a>
-
-          <a onClick={() => setShowMenu(!showMenu)} href="#skills" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Skills</span>
-          </a>
-
-
-          <a onClick={() => setShowMenu(!showMenu)} href="#projects" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Projects</span>
-          </a>
-
-          <a onClick={() => setShowMenu(!showMenu)} href="#experience" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Experience</span>
-          </a>
-          <a onClick={() => setShowMenu(!showMenu)} href="#contact" className='relative text-white/80 transition duration-300 hover:text-purple group'>
-            <span>Contact</span>
-          </a>
-            </div>
-          )
-        }
-
-
-
+        {/* Mobile menu button */}
+        <button
+          type='button'
+          aria-label={showMenu ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={showMenu}
+          onClick={() => setShowMenu((prev) => !prev)}
+          className='md:hidden p-2 rounded-lg text-white hover:bg-dark-300 transition duration-200 cursor-pointer'
+        >
+          {showMenu ? <FaXmark className='text-xl' /> : <FaBars className='text-xl' />}
+        </button>
       </div>
-      
-    </nav>
-  )
-}
 
-export default Navbar
+      {/* Mobile dropdown menu */}
+      {showMenu && (
+        <div className='md:hidden absolute top-full left-0 w-full bg-dark-200/95 backdrop-blur-md border-b border-dark-400 px-5 py-4 flex flex-col space-y-1 shadow-2xl'>
+          {navLinks.map((link) => (
+            <a
+              key={link.href}
+              onClick={() => setShowMenu(false)}
+              href={link.href}
+              className='block py-2.5 px-4 rounded-xl text-base font-medium text-white/90 hover:bg-dark-300 hover:text-purple transition duration-200'
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      )}
+    </nav>
+  );
+};
+
+export default Navbar;

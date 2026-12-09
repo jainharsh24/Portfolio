@@ -1,43 +1,42 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 
 
 const skills = [
   {
-    icon: () => <span>☕</span>,
-    name: "Java",
-    description: "Building backend applications with strong OOP and core Java fundamentals.",
-    tags: ["Java", "OOP", "Collections", "Exception Handling"]
+    icon: () => <span>💻</span>,
+    name: "Languages",
+    description: "Strong foundation in object-oriented programming, backend scripting, and web technologies.",
+    tags: ["Java", "Python", "JavaScript", "SQL", "OOP"]
   },
   {
     icon: () => <span>🌱</span>,
-    name: "Spring Boot",
-    description: "Developing REST APIs and backend applications with a focus on clean and maintainable architecture.",
-    tags: ["Spring Boot", "Spring Security", "Spring Data JPA"]
+    name: "Backend Development",
+    description: "Developing secure REST APIs and scalable backend systems with clean, maintainable architecture.",
+    tags: ["Spring Core", "Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "Thymeleaf", "REST APIs"]
   },
   {
     icon: () => <span>🗄️</span>,
     name: "Databases",
-    description: "Designing and working with relational databases for backend applications and data-driven systems.",
-    tags: ["PostgreSQL", "SQL", "Hibernate", "JPA"]
-  },
-  {
-    icon: () => <span>🧠</span>,
-    name: "Problem Solving",
-    description: "Strengthening algorithmic thinking and problem-solving skills through Data Structures and Algorithms.",
-    tags: ["DSA", "LeetCode", "Algorithms"]
+    description: "Designing and managing relational databases for data-driven and multi-user backend applications.",
+    tags: ["PostgreSQL", "SQLite", "SQL", "Hibernate", "JPA"]
   },
   {
     icon: () => <span>⚛️</span>,
     name: "Frontend Development",
-    description: "Building responsive interfaces and connecting them with backend services and REST APIs.",
-    tags: ["React", "JavaScript", "Tailwind CSS"]
+    description: "Building responsive user interfaces and connecting them cleanly with backend REST services.",
+    tags: ["React", "HTML5", "CSS3", "Tailwind CSS", "JavaScript"]
   },
   {
-    icon: () => <span>🛠️</span>,
-    name: "Development Tools",
-    description: "Using modern development tools for version control, deployment, and backend development.",
-    tags: ["Git", "GitHub", "Maven", "Linux", "AWS"]
+    icon: () => <span>⚙️</span>,
+    name: "Tools & Cloud",
+    description: "Using modern version control, containerization, and cloud tools to build and deploy applications.",
+    tags: ["Git", "GitHub", "Maven", "Docker", "Linux", "AWS EC2", "Postman"]
+  },
+  {
+    icon: () => <span>🔐</span>,
+    name: "Security, AI & DSA",
+    description: "Integrating static security analysis, LLM APIs, and algorithmic problem solving into real-world apps.",
+    tags: ["DSA (300+ LeetCode)", "Judge0", "Semgrep", "SpotBugs", "Groq API", "PDFBox"]
   }
 ];
 
@@ -46,23 +45,23 @@ const skills = [
 const Skills = () => {
   return (
 
-    <div id='skills' className ='py-20 bg-dark-100'>
-      <div className='container mx-auto px-6'>
+    <div id='skills' className='py-14 md:py-20 bg-dark-100 scroll-mt-16'>
+      <div className='container mx-auto px-5 sm:px-6'>
 
-        <h2 className='text-3xl font-bold text-center mb-4'>
+        <h2 className='text-3xl font-bold text-center mb-3'>
           My
           <span className='text-purple'> Skills</span>
         </h2>
         <p className='text-gray-400 text-center max-w-2xl 
-        mx-auto mb-16'>Technologies and concepts I use to build, understand, and improve software.</p>
+        mx-auto mb-10 md:mb-14'>Technologies and concepts I use to build, understand, and improve software.</p>
 
 
         <motion.div
-          initial={{ opacity: 0, y: 50 }}
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, ease: "easeOut" }}
-          viewport={{ once: false, amount: 0.2 }}
-          className='grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto'
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          viewport={{ once: true, amount: 0.1 }}
+          className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8 max-w-5xl mx-auto'
         >
       
           {
