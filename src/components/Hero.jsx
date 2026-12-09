@@ -10,24 +10,24 @@ function Hero() {
             transition={{ duration: 0.6, ease: "easeOut" }}
             viewport={{ once: true }}
             id='home'
-            className='md:min-h-screen flex items-center pt-24 pb-14 md:pt-28 md:pb-16 bg-gradient-to-r from-[#1a1a1a] via-[#2d2d2d] to-[#1a1a1a]'
+            className='min-h-screen flex items-center pt-24 pb-16 bg-gradient-to-r from-[#1a1a1a] via-[#2d2d2d] to-[#1a1a1a]'
         >
-            <div className='max-w-6xl mx-auto px-5 sm:px-6 flex flex-col-reverse md:flex-row items-center justify-center gap-8 md:gap-12 lg:gap-16'>
+            <div className='container mx-auto px-6 flex flex-col-reverse md:flex-row items-center justify-between gap-10'>
                 {/* leftside */}
-                <div className='w-full md:flex-1 max-w-xl text-center md:text-left'>
+                <div className='w-full md:w-1/2 text-center md:text-left'>
                     <p className='text-sm sm:text-base uppercase tracking-wider text-purple font-medium mb-2'>
                         Computer Engineer
                     </p>
 
-                    <h1 className='text-3xl sm:text-4xl md:text-6xl font-bold mb-3 md:mb-4'>
+                    <h1 className='text-4xl md:text-6xl font-bold mb-4'>
                         Hi, I&apos;m <span className='text-purple'>Harsh Jain</span>
                     </h1>
 
-                    <h2 className='text-[1.05rem] sm:text-2xl md:text-3xl lg:text-4xl font-semibold mb-4 md:mb-5 typewriter mx-auto md:mx-0'>
+                    <h2 className='text-[1.1rem] sm:text-2xl md:text-3xl lg:text-4xl font-semibold mb-5 typewriter mx-auto md:mx-0'>
                         Java Developer &amp; Problem Solver
                     </h2>
 
-                    <p className='text-base sm:text-lg text-gray-300 mb-6 max-w-2xl mx-auto md:mx-0 leading-relaxed'>
+                    <p className='text-base sm:text-lg text-gray-300 mb-6 leading-relaxed'>
                         I&apos;m a Computer Engineering student passionate about Java Backend Development and building real-world software solutions. I enjoy solving challenging problems and continuously improving as a software engineer.
                     </p>
 
@@ -86,8 +86,8 @@ function Hero() {
                 </div>
 
                 {/* rightside */}
-                <div className='shrink-0 flex justify-center'>
-                    <div className='relative w-40 h-40 sm:w-52 sm:h-52 md:w-80 md:h-80'>
+                <div className='w-full md:w-1/2 flex justify-center'>
+                    <div className='relative w-48 h-48 sm:w-64 sm:h-64 md:w-96 md:h-96'>
                         <div className='absolute inset-0 rounded-full bg-gradient-to-r from-purple to-pink p-1 shadow-xl shadow-purple/20'>
                             <motion.img
                                 animate={{ y: [0, -12, 0] }}

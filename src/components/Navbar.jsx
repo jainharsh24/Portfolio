@@ -13,7 +13,7 @@ const Navbar = () => {
   const [showMenu, setShowMenu] = useState(false);
 
   return (
-    <nav className='fixed top-0 left-0 w-full z-50 bg-dark-100/95 backdrop-blur-md border-b border-dark-300/60 py-3.5 px-5 sm:px-8 shadow-lg'>
+    <nav className='fixed top-0 left-0 w-full z-50 bg-dark-100/95 backdrop-blur-md border-b border-dark-300/60 py-4 px-6 shadow-lg'>
       <div className='container mx-auto flex justify-between items-center'>
         <a href="#home" className='inline-flex items-center text-2xl sm:text-3xl font-bold text-white tracking-tight'>
           Harsh&nbsp;<span className='text-purple'>Jain</span>
