@@ -45,7 +45,7 @@ const skills = [
 const Skills = () => {
   return (
 
-    <div id='skills' className='py-14 md:py-20 bg-dark-100 scroll-mt-16'>
+    <div id='skills' className='py-14 md:py-20 bg-dark-100 scroll-mt-1'>
       <div className='container mx-auto px-5 sm:px-6'>
 
         <h2 className='text-3xl font-bold text-center mb-3'>

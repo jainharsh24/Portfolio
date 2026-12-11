@@ -18,7 +18,7 @@ const Contact = () => {
                         Contact
                     </h2>
                     <p className='text-gray-400 text-sm sm:text-base max-w-xl'>
-                        Open to Java backend internships, entry-level software engineering roles, and collaborations.
+                        Open to Java internships and entry-level software engineering roles.
                     </p>
                 </div>
 

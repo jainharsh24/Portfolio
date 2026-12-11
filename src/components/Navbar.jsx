@@ -17,7 +17,6 @@ const Navbar = () => {
       <div className='container mx-auto flex justify-between items-center'>
         <a href="#home" className='inline-flex items-center text-2xl sm:text-3xl font-bold text-white tracking-tight'>
           Harsh&nbsp;<span className='text-purple'>Jain</span>
-          <span className='w-2.5 h-2.5 bg-purple rounded-full ml-1.5 mt-1'></span>
         </a>
 
         {/* Desktop menu */}

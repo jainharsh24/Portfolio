@@ -33,7 +33,7 @@ const achievements = [
 const Work = () => {
     return (
         
-        <div id='experience' className='py-14 md:py-20 bg-dark-100 scroll-mt-16'>
+        <div id='experience' className='py-14 md:py-20 bg-dark-100 scroll-mt-1'>
             <div className='container mx-auto px-5 sm:px-6'>
                 
                 {/* heading */}

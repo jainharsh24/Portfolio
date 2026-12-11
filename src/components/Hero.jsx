@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FaGithub, FaLinkedin, FaCode } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaCode , FaDownload} from 'react-icons/fa';
 import myphoto from '../assets/myphoto.jpg';
 
 function Hero() {
@@ -81,6 +81,16 @@ function Hero() {
                             className='hover:text-purple transition duration-300 text-2xl'
                         >
                             <FaCode />
+                        </a>
+
+                        <span className='text-gray-600'>|</span>
+                        <a
+                            href='/HarshjainResume.pdf'
+                            download='Harsh_Jain_Resume.pdf'
+                            className='inline-flex items-center gap-2 text-base font-medium text-gray-300 hover:text-purple transition duration-300'
+                        >
+                            <span>Resume</span>
+                            <FaDownload className='text-sm text-purple' />
                         </a>
                     </div>
                 </div>
