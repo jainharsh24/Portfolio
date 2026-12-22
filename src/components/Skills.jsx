@@ -6,25 +6,25 @@ const skills = [
     icon: () => <span>💻</span>,
     name: "Languages",
     description: "Strong foundation in object-oriented programming, backend scripting, and web technologies.",
-    tags: ["Java", "Python", "JavaScript", "SQL", "OOP"]
+    tags: ["Java", "Python", "JavaScript", "C++", "SQL", "OOP"]
   },
   {
     icon: () => <span>🌱</span>,
     name: "Backend Development",
     description: "Developing secure REST APIs and scalable backend systems with clean, maintainable architecture.",
-    tags: ["Spring Core", "Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "Thymeleaf", "REST APIs"]
+    tags: ["Spring Boot", "Spring Security", "Spring Data JPA", "Flask", "Node.js", "Express.js", "REST APIs"]
   },
   {
     icon: () => <span>🗄️</span>,
     name: "Databases",
-    description: "Designing and managing relational databases for data-driven and multi-user backend applications.",
-    tags: ["PostgreSQL", "SQLite", "SQL", "Hibernate", "JPA"]
+    description: "Designing and managing relational and NoSQL databases for data-driven and multi-user applications.",
+    tags: ["PostgreSQL", "MongoDB", "SQLite", "SQL", "Hibernate", "JPA"]
   },
   {
     icon: () => <span>⚛️</span>,
     name: "Frontend Development",
     description: "Building responsive user interfaces and connecting them cleanly with backend REST services.",
-    tags: ["React", "HTML5", "CSS3", "Tailwind CSS", "JavaScript"]
+    tags: ["React", "HTML5", "CSS3", "Tailwind CSS", "Thymeleaf", "JavaScript"]
   },
   {
     icon: () => <span>⚙️</span>,
