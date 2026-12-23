@@ -88,7 +88,7 @@ function Hero() {
                         </a>
 
                         <a
-                            href='/HarshjainResume.pdf'
+                            href='/harshResume.pdf'
                             download='Harsh_Jain_Resume.pdf'
                             className='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-dark-300/80 border border-dark-400 hover:border-purple text-sm font-medium text-gray-200 hover:text-purple transition duration-300'
                         >
