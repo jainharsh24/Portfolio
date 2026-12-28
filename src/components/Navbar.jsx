@@ -3,9 +3,9 @@ import { FaBars, FaXmark } from 'react-icons/fa6';
 
 const navLinks = [
   { href: '#home', label: 'Home' },
-  { href: '#skills', label: 'Skills' },
   { href: '#projects', label: 'Projects' },
   { href: '#experience', label: 'Experience' },
+  { href: '#skills', label: 'Skills' },
   { href: '#contact', label: 'Contact' },
 ];
 
